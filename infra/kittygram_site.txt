@@ -1,0 +1,5 @@
+IP: 89.169.171.59;
+name_taski: https://globetaski.ddns.net;
+name_kittygram: https://globekitty.duckdns.org;
+login: admin;
+password: admin;
